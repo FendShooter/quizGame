@@ -1,0 +1,139 @@
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  list-style: none;
+  -webkit-font-smoothing: antialiased;
+  box-sizing: inherit;
+}
+:root {
+  --bg-color: hsl(38, 52%, 88%);
+  --main-color: #d35a27;
+  color-scheme: light dark;
+}
+html {
+  box-sizing: border-box;
+  font-size: 62.5%;
+}
+body {
+  height: 100vh;
+  height: 100dvh;
+  background: var(--bg-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+svg,
+img {
+  max-width: 100%;
+  /* ? aspect-ratio: 1/1; */
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+button {
+  font-family: inherit;
+}
+
+.container {
+  max-width: 60rem;
+  width: 100%;
+  background: white;
+  margin: 0 auto;
+  box-shadow: 0 4px 12px #ccc;
+  padding: 2rem;
+  border-radius: 12px;
+  color: black;
+  text-align: center;
+}
+h1 {
+  font-weight: 900;
+}
+
+h2 {
+  font-size: 2.3rem;
+  font-weight: 800;
+  color: var(--main-color);
+}
+
+.flex {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.screen {
+  display: none;
+}
+.screen.active {
+  display: flex;
+}
+
+.start-btn {
+  align-self: center;
+  cursor: pointer;
+}
+.screen p {
+  font-size: 1.9rem;
+  color: #4f4f4f;
+}
+
+.screen .btn {
+  padding: 1.5rem 3rem;
+  border: none;
+  border-radius: 12px;
+  background: var(--main-color);
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.quiz-info {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+.screen .result-message {
+  font-size: 2.3rem;
+  color: var(--main-color);
+  margin: 1.5rem 0;
+}
+
+.result-info {
+  background: var(--bg-color);
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+.restart-btn {
+  align-self: center;
+}
+
+.progress {
+  height: 1rem;
+  border-radius: 25px;
+}
+.answers-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.btn-answer {
+  text-align: left;
+  background: hsl(from var(--main-color) h s l / 20%);
+  padding: 1rem;
+  outline: 1px solid #ccc;
+  border: none;
+  color: black;
+  font-weight: 500;
+  font-size: 1.9rem;
+  cursor: pointer;
+  border-radius: 8px;
+}
+.wrong-answer {
+  outline: 2px solid red;
+}
+.correct-answer {
+  outline: 2px solid green;
+  background: hsl(from green h s l / 20%);
+}
